@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Letter From The Founders — The Saath Campaign</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Poppins:wght@400;500;600;700&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F1E9D8; --ink:#1A1A1A; --navy:#1B2A4A; --red:#B5342E; --brown:#8B6A34; --line:rgba(26,26,26,0.15);
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{font-family:'Poppins', sans-serif; background:var(--paper); color:var(--ink);}
+  a{text-decoration:none; color:inherit;}
+  .wrap{max-width:760px; margin:0 auto; padding:0 32px;}
+
+  header{background:var(--navy); color:var(--paper); padding:20px 0;}
+  .nav{display:flex; justify-content:space-between; align-items:center; max-width:900px; margin:0 auto; padding:0 32px;}
+  .logo{font-family:'Archivo Black', sans-serif; font-size:1.3rem;}
+  .logo .saath{color:#E8A93A;}
+  .back{
+    font-weight:600; font-size:0.9rem; display:flex; align-items:center; gap:6px;
+    border:1.5px solid rgba(241,233,216,0.5); padding:8px 16px; border-radius:20px;
+  }
+  .back:hover{background:rgba(241,233,216,0.12);}
+
+  .page-hero{padding:70px 0 20px;}
+  .eyebrow{
+    font-weight:700; text-transform:uppercase; letter-spacing:0.08em; font-size:0.85rem;
+    color:var(--navy); display:flex; align-items:center; gap:10px; margin-bottom:16px;
+  }
+  .eyebrow::before{content:''; width:26px; height:2px; background:var(--red);}
+  h1{font-family:'Archivo Black', sans-serif; font-size:clamp(1.8rem,4.5vw,2.6rem); line-height:1.15; margin-bottom:10px;}
+
+  .letter{
+    background:#fff; border:1px solid var(--line); border-radius:6px;
+    padding:52px 48px; margin:30px 0 70px;
+    font-family:'Kalam', cursive; font-size:1.15rem; line-height:1.85; color:#2b2b2b;
+  }
+  .letter p{margin-bottom:20px;}
+  .signature{
+    margin-top:36px; font-family:'Kalam', cursive; font-weight:700; font-size:1.3rem; color:var(--navy);
+  }
+  .signature .role{
+    font-family:'Poppins', sans-serif; font-weight:500; font-size:0.85rem; color:#6b6350; margin-top:4px;
+  }
+
+  footer{text-align:center; padding:26px; font-size:0.8rem; color:#6b6350; border-top:1px solid var(--line);}
+
+  @media (max-width:600px){
+    .letter{padding:34px 26px; font-size:1.05rem;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a class="logo" href="index.html?entered=1">the<span class="saath">saath</span>campaign</a>
+    <a class="back" href="index.html?entered=1">← Home</a>
+  </div>
+</header>
+
+<div class="wrap">
+  <section class="page-hero">
+    <div class="eyebrow">04 · Letter From The Founders</div>
+    <h1>A note from the people who started this.</h1>
+  </section>
+
+  <div class="letter">
+    <p>Dear reader,</p>
+    <p>We started Saath because we kept meeting students who were sharp, curious, and completely unprepared for things that had nothing to do with how smart they were — how to spot a scam, how to open a bank account, what to do if their rights were violated, why the choices we make today matter for tomorrow.</p>
+    <p>None of that is in the syllabus. So we decided to bring it in ourselves — not as a one-time assembly, but as something we'd keep showing up for.</p>
+    <p>Every session you'll read about on this site was taught by a volunteer who chose to spend their time in a classroom instead of somewhere easier. That's the whole idea behind the name: <em>saath</em> means together, and nothing about this campaign works without people willing to show up, again and again, for students they've never met.</p>
+    <p>If this page found you at the right moment — as a teacher, a volunteer, or someone who just believes in this — we'd love to have you with us.</p>
+    <p>With gratitude,</p>
+    <div class="signature">
+      The Saath Campaign Team
+      <div class="role">Founders &amp; volunteers</div>
+    </div>
+  </div>
+</div>
+
+<footer>© 2026 The Saath Campaign. Built together, taught together.</footer>
+
+</body>
+</html>

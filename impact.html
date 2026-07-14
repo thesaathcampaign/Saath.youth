@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Impact Graphics — The Saath Campaign</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F1E9D8; --ink:#1A1A1A; --navy:#1B2A4A; --red:#B5342E; --brown:#8B6A34; --line:rgba(26,26,26,0.15);
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{font-family:'Poppins', sans-serif; background:var(--paper); color:var(--ink);}
+  a{text-decoration:none; color:inherit;}
+  .wrap{max-width:900px; margin:0 auto; padding:0 32px;}
+
+  header{background:var(--brown); color:var(--paper); padding:20px 0;}
+  .nav{display:flex; justify-content:space-between; align-items:center;}
+  .logo{font-family:'Archivo Black', sans-serif; font-size:1.3rem;}
+  .logo .saath{color:#1A1A1A;}
+  .back{
+    font-weight:600; font-size:0.9rem; display:flex; align-items:center; gap:6px;
+    border:1.5px solid rgba(241,233,216,0.5); padding:8px 16px; border-radius:20px;
+  }
+  .back:hover{background:rgba(241,233,216,0.12);}
+
+  .page-hero{padding:70px 0 30px;}
+  .eyebrow{
+    font-weight:700; text-transform:uppercase; letter-spacing:0.08em; font-size:0.85rem;
+    color:var(--brown); display:flex; align-items:center; gap:10px; margin-bottom:16px;
+  }
+  .eyebrow::before{content:''; width:26px; height:2px; background:var(--red);}
+  h1{font-family:'Archivo Black', sans-serif; font-size:clamp(2rem,4.5vw,3rem); line-height:1.1; margin-bottom:20px;}
+  .lede{font-size:1.1rem; color:#3a3529; max-width:64ch; line-height:1.6;}
+
+  main{padding-bottom:80px;}
+
+  .stat-grid{
+    display:grid; grid-template-columns:repeat(4,1fr); gap:2px;
+    background:var(--line); border:1px solid var(--line); margin-top:40px;
+  }
+  .stat{background:#fff; padding:28px 22px;}
+  .stat .num{font-family:'Archivo Black', sans-serif; font-size:2rem; color:var(--navy);}
+  .stat .label{font-size:0.82rem; color:#5c5546; margin-top:6px; text-transform:uppercase; letter-spacing:0.03em;}
+
+  .block{margin-top:50px;}
+  .block h2{font-family:'Archivo Black', sans-serif; font-size:1.4rem; color:var(--navy); margin-bottom:18px;}
+
+  .bars{display:flex; flex-direction:column; gap:18px;}
+  .bar-row{display:grid; grid-template-columns:170px 1fr 60px; align-items:center; gap:14px;}
+  .bar-row .name{font-size:0.92rem; font-weight:600;}
+  .bar-track{background:#fff; border:1px solid var(--line); border-radius:6px; height:14px; overflow:hidden;}
+  .bar-fill{height:100%; border-radius:6px 0 0 6px;}
+  .bar-row .pct{font-family:'Archivo Black', sans-serif; font-size:0.85rem; text-align:right;}
+
+  .fill-cyber{background:#3D7FD9;}
+  .fill-financial{background:#D99A2B;}
+  .fill-legal{background:#7A3B46;}
+  .fill-sustain{background:#5C7A4E;}
+
+  footer{text-align:center; padding:26px; font-size:0.8rem; color:#6b6350; border-top:1px solid var(--line);}
+  @media (max-width:700px){
+    .stat-grid{grid-template-columns:1fr 1fr;}
+    .bar-row{grid-template-columns:110px 1fr 50px;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="index.html?entered=1">the<span class="saath">saath</span>campaign</a>
+    <a class="back" href="index.html?entered=1">← Home</a>
+  </div>
+</header>
+
+<div class="wrap">
+  <section class="page-hero">
+    <div class="eyebrow">03 · Impact Graphics</div>
+    <h1>The numbers behind the sessions.</h1>
+    <p class="lede">A snapshot of what the campaign has reached so far — replace these placeholder figures with your own tracked data.</p>
+  </section>
+
+  <main>
+    <div class="stat-grid">
+      <div class="stat"><div class="num">40+</div><div class="label">Schools reached</div></div>
+      <div class="stat"><div class="num">6,000+</div><div class="label">Students taught</div></div>
+      <div class="stat"><div class="num">4</div><div class="label">Core subjects</div></div>
+      <div class="stat"><div class="num">120+</div><div class="label">Sessions run</div></div>
+    </div>
+
+    <div class="block">
+      <h2>Sessions by subject</h2>
+      <div class="bars">
+        <div class="bar-row">
+          <span class="name">Cyber Security</span>
+          <div class="bar-track"><div class="bar-fill fill-cyber" style="width:78%;"></div></div>
+          <span class="pct">78%</span>
+        </div>
+        <div class="bar-row">
+          <span class="name">Financial Literacy</span>
+          <div class="bar-track"><div class="bar-fill fill-financial" style="width:90%;"></div></div>
+          <span class="pct">90%</span>
+        </div>
+        <div class="bar-row">
+          <span class="name">Legal Literacy</span>
+          <div class="bar-track"><div class="bar-fill fill-legal" style="width:64%;"></div></div>
+          <span class="pct">64%</span>
+        </div>
+        <div class="bar-row">
+          <span class="name">Sustainability</span>
+          <div class="bar-track"><div class="bar-fill fill-sustain" style="width:71%;"></div></div>
+          <span class="pct">71%</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="block">
+      <h2>A note on this data</h2>
+      <p style="color:#3a3529; line-height:1.75;">These figures are placeholders so you can see the layout in action. Swap in your own totals from session sign-in sheets or your volunteer tracker to keep this page accurate.</p>
+    </div>
+  </main>
+</div>
+
+<footer>© 2026 The Saath Campaign. Built together, taught together.</footer>
+
+</body>
+</html>

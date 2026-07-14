@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Documentation — The Saath Campaign</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F1E9D8; --ink:#1A1A1A; --navy:#1B2A4A; --red:#B5342E; --brown:#8B6A34; --line:rgba(26,26,26,0.15);
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{font-family:'Poppins', sans-serif; background:var(--paper); color:var(--ink);}
+  a{text-decoration:none; color:inherit;}
+  .wrap{max-width:900px; margin:0 auto; padding:0 32px;}
+
+  header{background:var(--red); color:var(--paper); padding:20px 0;}
+  .nav{display:flex; justify-content:space-between; align-items:center;}
+  .logo{font-family:'Archivo Black', sans-serif; font-size:1.3rem;}
+  .logo .saath{color:#1A1A1A;}
+  .back{
+    font-weight:600; font-size:0.9rem; display:flex; align-items:center; gap:6px;
+    border:1.5px solid rgba(241,233,216,0.5); padding:8px 16px; border-radius:20px;
+  }
+  .back:hover{background:rgba(241,233,216,0.12);}
+
+  .page-hero{padding:70px 0 30px;}
+  .eyebrow{
+    font-weight:700; text-transform:uppercase; letter-spacing:0.08em; font-size:0.85rem;
+    color:var(--red); display:flex; align-items:center; gap:10px; margin-bottom:16px;
+  }
+  .eyebrow::before{content:''; width:26px; height:2px; background:var(--navy);}
+  h1{font-family:'Archivo Black', sans-serif; font-size:clamp(2rem,4.5vw,3rem); line-height:1.1; margin-bottom:20px;}
+  .lede{font-size:1.1rem; color:#3a3529; max-width:64ch; line-height:1.6;}
+
+  main{padding-bottom:80px;}
+  .doc-list{margin-top:40px; display:flex; flex-direction:column; gap:2px; background:var(--line); border:1px solid var(--line);}
+  .doc-item{
+    background:#fff; padding:24px 26px; display:flex; justify-content:space-between; align-items:center; gap:20px;
+  }
+  .doc-item .info h3{font-size:1.05rem; color:var(--ink); margin-bottom:4px;}
+  .doc-item .info p{font-size:0.9rem; color:#5c5546;}
+  .doc-item .tag{
+    font-family:'Archivo Black', sans-serif; font-size:0.75rem; text-transform:uppercase;
+    padding:6px 12px; border-radius:4px; white-space:nowrap;
+  }
+  .tag-cyber{background:#E8F0FC; color:#3D7FD9;}
+  .tag-financial{background:#FBF1E0; color:#D99A2B;}
+  .tag-legal{background:#F5E9EB; color:#7A3B46;}
+  .tag-sustain{background:#EBF1E7; color:#5C7A4E;}
+
+  .block{margin-top:50px;}
+  .block h2{font-family:'Archivo Black', sans-serif; font-size:1.4rem; color:var(--navy); margin-bottom:14px;}
+  .block p{color:#3a3529; line-height:1.75; margin-bottom:14px;}
+  .block ol{padding-left:22px; color:#3a3529; line-height:1.9;}
+
+  footer{text-align:center; padding:26px; font-size:0.8rem; color:#6b6350; border-top:1px solid var(--line);}
+  @media (max-width:600px){ .doc-item{flex-direction:column; align-items:flex-start;} }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="index.html?entered=1">the<span class="saath">saath</span>campaign</a>
+    <a class="back" href="index.html?entered=1">← Home</a>
+  </div>
+</header>
+
+<div class="wrap">
+  <section class="page-hero">
+    <div class="eyebrow">02 · Documentation</div>
+    <h1>How every session is built.</h1>
+    <p class="lede">Each subject Saath teaches has its own curriculum module — designed for one classroom session, adaptable to any grade level or region. Here's what's inside each one.</p>
+  </section>
+
+  <main>
+    <div class="doc-list">
+      <div class="doc-item">
+        <div class="info">
+          <h3>Cyber Security Module</h3>
+          <p>Phishing awareness, password hygiene, and reporting cybercrime.</p>
+        </div>
+        <span class="tag tag-cyber">Cyber</span>
+      </div>
+      <div class="doc-item">
+        <div class="info">
+          <h3>Financial Literacy Module</h3>
+          <p>Bank accounts, UPI safety, budgeting, and spotting investment fraud.</p>
+        </div>
+        <span class="tag tag-financial">Financial</span>
+      </div>
+      <div class="doc-item">
+        <div class="info">
+          <h3>Legal Literacy Module</h3>
+          <p>Student rights, filing an FIR, and where to access free legal aid.</p>
+        </div>
+        <span class="tag tag-legal">Legal</span>
+      </div>
+      <div class="doc-item">
+        <div class="info">
+          <h3>Sustainability Module</h3>
+          <p>Waste segregation, resource habits, and local environmental action.</p>
+        </div>
+        <span class="tag tag-sustain">Sustainability</span>
+      </div>
+    </div>
+
+    <div class="block">
+      <h2>Running a session at your school</h2>
+      <ol>
+        <li>Reach out through the homepage to schedule a subject and grade level.</li>
+        <li>We localise the relevant module to your students' language and context.</li>
+        <li>A volunteer facilitator runs the interactive, discussion-based session.</li>
+        <li>We leave behind take-home material and follow up with teachers after.</li>
+      </ol>
+    </div>
+
+    <div class="block">
+      <h2>For volunteers</h2>
+      <p>Each module comes with a facilitator guide, discussion prompts, and printable handouts. Volunteers are paired with an experienced facilitator for their first two sessions before leading one independently.</p>
+    </div>
+  </main>
+</div>
+
+<footer>© 2026 The Saath Campaign. Built together, taught together.</footer>
+
+</body>
+</html>
